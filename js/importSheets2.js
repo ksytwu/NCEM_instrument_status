@@ -20,7 +20,7 @@ $(document).ready(function() {
 					
 					//Add section name ONCE
 					checkToolDOM = document.getElementById(data.values[step][0]);
-					var sectionClass = data.values[step][0].replace(' ','_').replace('.','_'); // remove spaces from section name to parse as sectionID
+					var sectionClass = data.values[step][0].replace(/ /g,'_').replace(/\./g,'_'); // remove spaces from section name to parse as sectionID
 					
 					if (checkToolDOM == null) {
 						$("#tableBody").append('<tr id="'+data.values[step][0]+'" class="table-secondary td-left '+sectionClass+'"><th scope"row" colspan="5">'+data.values[step][0]+'</th></tr>');
